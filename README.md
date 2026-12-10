@@ -1,23 +1,25 @@
-# Lab 8: ETL Testing
+# Laboratory 8: ETL Pipeline Testing
 
-This repository contains the completed ETL Testing project.
+The project source code is in [lab8_etl_testing/](./lab8_etl_testing/).
 
-## Project files
+## Contents
+- ETL pipeline and employee sample CSV
+- Pytest tests for extraction, transformation, and SQLite loading
+- Great Expectations data quality checks
+- Runtime and memory performance tests
+- Requirements and test runner
 
-Download and extract [laboratory_8_submission.zip](./laboratory_8_submission.zip) to access the full project, including:
-- ETL pipeline and employee sample data
-- Pytest tests for ETL behavior
-- Data quality checks
-- Performance tests
-- Test runner and setup instructions
-- Execution evidence
+## Run
+Open the project folder and install dependencies:
 
-## Test status
+```bash
+cd lab8_etl_testing
+python -m pip install -r requirements.txt
+python etl_pipeline.py
+python run_all_tests.py
+```
 
-The prepared test run reported 6 passed and 1 skipped. The skipped check requires Great Expectations, which was not installed in the execution environment.
+The ETL pipeline creates `employees.db` in the project working directory.
 
-See the project README and evidence files inside the archive for details.
-
-## Run locally
-
-Extract the archive, open the `lab8_etl_testing` folder, install dependencies from `requirements.txt`, then follow its README.
+## Test evidence
+The recorded run has 6 passed, 1 skipped, and 0 failed. The skipped integration test requires Great Expectations, which was unavailable in the test environment. See `evidence/` for the execution log and environment note.
