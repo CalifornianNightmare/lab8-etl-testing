@@ -1,0 +1,14 @@
+Laboratory 8 recorded execution
+
+ETL run:
+ETL завершен: 7 записей загружено в employees.db
+
+Test results:
+- tests/test_etl.py: 4 passed
+- test_data_quality.py: 1 skipped
+- test_performance.py: 2 passed
+- Overall: 6 passed, 1 skipped, 0 failed
+
+The skipped test is the Great Expectations integration test. Great Expectations
+was listed in requirements.txt but was not installed in the execution
+environment. The package index was unreachable, so it could not be installed.
